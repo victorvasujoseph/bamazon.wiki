@@ -1,4 +1,5 @@
-![](https://github.com/victorvasujoseph/bamazon/tree/master/images/Screen Shot 2018-12-16 at 7.45.57 AM.png)
 Welcome to the bamazon wiki!
+
+![](https://github.com/victorvasujoseph/bamazon/blob/master/images/Screen%20Shot%202018-12-16%20at%207.45.57%20AM.png)
 
 
